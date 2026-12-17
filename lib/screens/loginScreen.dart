@@ -6,7 +6,23 @@ class Loginscreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: FloatingActionButton(onPressed: ()=> Navigator.pushNamed(context, '/jugador'),
+      body: Container(
+
+        decoration: BoxDecoration(
+          image: DecorationImage(
+          fit: BoxFit.fill,  
+          image : NetworkImage("https://artworks.thetvdb.com/banners/posters/79349-27.jpg"))
+        ),
+
+
+
+        child: Column(
+          children: [
+            TextField(),
+            FloatingActionButton(onPressed: ()=> Navigator.pushNamed(context, '/jugador'),
+            ),
+          ],
+        ),
       ),
     );
   }
